@@ -1,0 +1,36 @@
+<!doctype html>
+<html lang="zh-CN"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#000000"><meta name="format-detection" content="telephone=no">
+<title>圣诞快乐｜欢迎来到 ZEN 宇宙</title>
+<meta name="description" content="五个世界，一棵圣诞树。">
+<style>
+*{box-sizing:border-box;margin:0;-webkit-tap-highlight-color:transparent}
+html,body{height:100%;background:#000;overflow:hidden;overscroll-behavior:none}
+body{position:fixed;inset:0;color:#f4f2ec;font-family:"PingFang SC","HarmonyOS Sans SC","MiSans","Noto Sans SC",system-ui,sans-serif}
+canvas{position:absolute;inset:0;width:100%;height:100%;touch-action:none;display:block}
+.crt{position:absolute;inset:0;pointer-events:none;z-index:5;background:repeating-linear-gradient(0deg,rgba(0,0,0,.26) 0 1px,transparent 1px 3px)}
+.shade{position:absolute;inset:auto 0 0;height:46%;pointer-events:none;background:linear-gradient(transparent,rgba(1,5,7,.95) 52%)}
+.top{position:absolute;z-index:3;top:calc(env(safe-area-inset-top) + 12px);left:16px;right:16px;display:flex;justify-content:space-between;align-items:center;font:12px ui-monospace,Menlo,monospace}
+.mark{display:flex;gap:8px;align-items:center}.mark i{width:8px;height:8px;background:#c8f250}
+button{font:600 15px "PingFang SC",system-ui,sans-serif;color:inherit;border:1px solid #30363a;background:rgba(5,9,11,.7);border-radius:5px;height:48px;padding:0 22px;cursor:pointer}
+button:active{transform:translateY(1px)}button:focus-visible{outline:2px solid #fff;outline-offset:3px}
+#sound{height:44px;padding:0 14px;font-size:13px}
+#next{background:#c8f250;color:#10150a;border-color:#c8f250;min-width:136px;box-shadow:0 0 22px rgba(200,242,80,.28)}
+.copy{position:absolute;z-index:3;left:20px;right:20px;bottom:calc(env(safe-area-inset-bottom) + 26px);max-width:480px}
+.words{transition:opacity .35s,transform .35s}.words.off{opacity:0;transform:translateY(8px)}
+.tag{font:12px ui-monospace,Menlo,monospace;color:#c8f250;margin-bottom:10px}
+h1{font-size:clamp(27px,7.6vw,44px);line-height:1.22;font-weight:700;text-shadow:0 0 18px rgba(255,255,255,.3);text-wrap:balance}
+p{font-size:16px;line-height:1.65;color:#cfcdd2;margin:10px 0 20px;min-height:53px;text-wrap:balance}
+.row{display:flex;gap:10px;align-items:center}
+#dots{display:flex;gap:7px;margin-left:auto}#dots i{width:6px;height:6px;border-radius:50%;background:#565b60}#dots i.on{background:#c8f250}
+.clean .top,.clean .copy,.clean .shade{display:none}
+@media(min-width:800px){.top{left:28px;right:28px}.copy{left:36px;bottom:36px}.shade{height:100%;width:55%;background:linear-gradient(90deg,rgba(1,5,7,.7),transparent)}}
+button{white-space:nowrap}@media(max-width:359px){button{padding:0 14px}#next{min-width:112px}#dots{gap:5px}#dots i{width:5px;height:5px}}
+@media(max-height:480px){p{min-height:0;margin:6px 0 12px;font-size:14px}h1{font-size:24px}.copy{max-width:46%}}
+</style></head><body>
+<canvas id="c" aria-hidden="true"></canvas><div class="shade"></div>
+<div class="top"><div class="mark"><i></i><span id="brand"></span></div><button id="sound" aria-pressed="false">音乐 关</button></div>
+<main class="copy"><div class="words" id="words" aria-live="polite"><div class="tag" id="tag"></div><h1 id="title"></h1><p id="text"></p></div>
+<div class="row"><button id="next"></button><button id="back" hidden>返回</button><div id="dots" aria-hidden="true"></div></div></main>
+<div class="crt"></div><!--APP--></body></html>

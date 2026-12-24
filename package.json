@@ -1,0 +1,1 @@
+{"name":"zen-christmas-h5","private":true,"type":"module","scripts":{"build":"node scripts/build.mjs","shots":"node scripts/shots.mjs","export":"node scripts/export.mjs","article":"node scripts/article.mjs"},"devDependencies":{"esbuild":"^0.28.2","playwright":"^1.66.1","three":"^0.188.0"}}
